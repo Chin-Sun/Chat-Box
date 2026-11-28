@@ -1,0 +1,38 @@
+/* Design tokens. Light by default; follows the OS dark mode. No business rules here. */
+:root {
+  --bg: #f7f7f8;
+  --surface: #ffffff;
+  --surface-2: #f0f0f3;
+  --border: #e4e4e9;
+  --text: #1c1c21;
+  --text-dim: #6b6b76;
+  --accent: #5b5bf0;
+  --accent-text: #ffffff;
+  --accent-soft: #ececff;
+  --danger: #d33a3a;
+  --danger-soft: #fdecec;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --shadow: 0 1px 2px rgb(0 0 0 / 6%), 0 8px 24px rgb(0 0 0 / 6%);
+  --font:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131316;
+    --surface: #1b1b20;
+    --surface-2: #25252c;
+    --border: #2f2f38;
+    --text: #ececf1;
+    --text-dim: #9a9aa8;
+    --accent: #7c7cff;
+    --accent-text: #11111a;
+    --accent-soft: #272747;
+    --danger: #ff7a7a;
+    --danger-soft: #3a2024;
+    --shadow: 0 1px 2px rgb(0 0 0 / 40%), 0 8px 24px rgb(0 0 0 / 30%);
+  }
+}

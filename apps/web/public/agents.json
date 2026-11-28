@@ -1,0 +1,9 @@
+{
+  "agents": [
+    {
+      "name": "示例智能体",
+      "description": "把 botId 换成你在 Coze Studio 里发布的智能体 ID",
+      "botId": "7712389941937831936"
+    }
+  ]
+}
